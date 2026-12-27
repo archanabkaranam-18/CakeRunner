@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <title>Cake Runner</title>
+    <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div id="app">
+        <canvas id="c" width="460" height="720"></canvas>
+        <div id="menu" class="ov">
+            <h1><span>Cake</span><span>Runner</span></h1>
+            <p class="sub">Outrun the big bully, grab every cake, and use gadgets to stay ahead.</p>
+            <button id="bPlay" class="btn pink">Play</button>
+            <div class="card gads">
+                <span>🚁 Propeller: fly over all</span>
+                <span>👟 Rocket shoes: smash through</span>
+                <span>🧲 Magnet: pulls in cakes</span>
+                <span>🛡️ Shield: blocks one hit</span>
+            </div>
+            <div class="card">
+                <div id="aiS">AI player: not trained yet</div>
+                <canvas id="ch" width="300" height="56"></canvas>
+                <div class="row"><button id="bTrain" class="btn sky sm">Train AI</button><button id="bWatch" class="btn vio sm" disabled>Watch AI</button></div>
+            </div>
+            <p class="how">Arrow keys: left and right change lane, up jumps, down slides, Space uses a gadget. On a phone, swipe and tap the gadget slot.</p>
+        </div>
+        <div id="over" class="ov hid">
+            <h2 id="oT">Caught!</h2>
+            <div id="oS"></div>
+            <button id="bAgain" class="btn pink">Play again</button>
+            <button id="bMenu" class="btn sky">Menu</button>
+        </div>
+    </div>
+    <script src="game.js"></script>
+</body>
+
+</html>
